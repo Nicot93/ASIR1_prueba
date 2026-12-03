@@ -1,1 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bar-bacoa</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-black text-light">
 
+    <!-- Menú de navegación-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="index.html">🔥 BAR-BACOA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="carta.html">Carta (Carnes y Birras)</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning fw-bold" href="nochevieja.html">🎉 Fiesta Nochevieja</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">El Garito</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- carta -->
+    <div style="background: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url('img/menu.jpg') center/cover fixed no-repeat;">
+        <main class="container py-5">
+            <h1 class="text-center mb-5 fw-bold text-uppercase" style="letter-spacing: 2px;">Nuestra Carta</h1>
+            
+            <div class="row">
+                <!-- Columna de Carnes -->
+                <div class="col-md-6 mb-4">
+                    <h2 class="border-bottom border-danger border-2 pb-2 text-danger fw-bolder text-uppercase" style="letter-spacing: 2px;">🥩 Nuestras Carnes</h2>
+                    <ul class="list-group rounded-0 border border-danger border-2 shadow-lg mt-3">
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Costillar Bar-Bacoa</h5>
+                                <small class="font-monospace text-light opacity-75">Costillas de cerdo asadas a baja temperatura con salsa barbacoa casera.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">14,50 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Chuletón de Vaca Vieja (500g)</h5>
+                                <small class="font-monospace text-light opacity-75">Acompañado de patatas fritas caseras y pimientos de padrón.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">22,00 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Entrecot de Ternera Madurada</h5>
+                                <small class="font-monospace text-light opacity-75">350g a la parrilla de encina con sal en escamas y patatas panadera.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">18,50 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Secreto Ibérico a la Brasa</h5>
+                                <small class="font-monospace text-light opacity-75">Corte jugoso de bellota con toque ahumado y chimichurri casero.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">15,00 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Hamburguesa "La Brasa"</h5>
+                                <small class="font-monospace text-light opacity-75">200g de ternera, queso cheddar, bacon crujiente y cebolla caramelizada.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">11,50 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Alitas de Pollo Ahumadas (10 uds)</h5>
+                                <small class="font-monospace text-light opacity-75">Maceradas 24h en especias cajún y terminadas al fuego vivo.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">9,50 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Chorizo Criollo y Morcilla</h5>
+                                <small class="font-monospace text-light opacity-75">Ración ideal para compartir mientras cae la primera ronda.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">8,00 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Patatas Bravas "Infierno"</h5>
+                                <small class="font-monospace text-light opacity-75">Patatas gajo caseras con salsa brava ahumada y alioli de ajo asado.</small>
+                            </div>
+                            <span class="badge bg-danger text-white rounded-pill fs-6 ms-2">6,50 €</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna de Cervezas -->
+                <div class="col-md-6 mb-4">
+                    <h2 class="border-bottom border-danger border-2 pb-2 text-danger fw-bolder text-uppercase" style="letter-spacing: 2px;">🍺 Nuestras Cervezas</h2>
+                    <ul class="list-group rounded-0 border border-danger border-2 shadow-lg mt-3">
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Pinta Rubia de Barril</h5>
+                                <small class="font-monospace text-light opacity-75">Cerveza lager clásica tirada a -2 grados.</small>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill fs-6 ms-2">3,50 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">IPA Artesana de la Casa</h5>
+                                <small class="font-monospace text-light opacity-75">Con intenso sabor a lúpulo y notas cítricas.</small>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill fs-6 ms-2">4,80 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Doble Malta Tostada</h5>
+                                <small class="font-monospace text-light opacity-75">6,5% vol. Con cuerpo intenso, sabor a malta caramelizada y espuma cremosa.</small>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill fs-6 ms-2">4,20 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Cerveza Negra Tostada</h5>
+                                <small class="font-monospace text-light opacity-75">Cuerpo denso con toques a café y cacao, ideal para carnes rojas.</small>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill fs-6 ms-2">4,50 €</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-danger d-flex justify-content-between align-items-center py-3">
+                            <div>
+                                <h5 class="mb-1 fw-bold">Belga de Abadía (Tercio)</h5>
